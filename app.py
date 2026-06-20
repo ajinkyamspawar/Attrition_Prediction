@@ -30,22 +30,22 @@ col1, col2, col3 = st.columns(3)
 
 with col1:
     EnvironmentSatisfaction = st.selectbox(
-        "Environment Satisfaction", [1, 2, 3, 4], index=2
+        "Environment Satisfaction", [1, 2, 3, 4], index=0
     )
     JobInvolvement = st.selectbox(
-        "Job Involvement", [1, 2, 3, 4], index=2
+        "Job Involvement", [1, 2, 3, 4], index=0
     )
     JobLevel = st.selectbox(
         "Job Level", [1, 2, 3, 4, 5], index=0
     )
     NumCompaniesWorked = st.number_input(
-        "Number of Companies Worked", min_value=0, max_value=20, value=2
+        "Number of Companies Worked", min_value=0, max_value=20, value=0
     )
     PercentSalaryHike = st.number_input(
-        "Percent Salary Hike", min_value=0, max_value=100, value=15
+        "Percent Salary Hike", min_value=0, max_value=100, value=0
     )
     PerformanceRating = st.selectbox(
-        "Performance Rating", [1, 2, 3, 4], index=2
+        "Performance Rating", [1, 2, 3, 4], index=0
     )
 
 with col2:
@@ -53,19 +53,19 @@ with col2:
         "Stock Option Level", [0, 1, 2, 3], index=0
     )
     TotalWorkingYears = st.number_input(
-        "Total Working Years", min_value=0, max_value=50, value=5
+        "Total Working Years", min_value=0, max_value=50, value=0
     )
     YearsAtCompany = st.number_input(
-        "Years At Company", min_value=0, max_value=40, value=3
+        "Years At Company", min_value=0, max_value=40, value=0
     )
     YearsInCurrentRole = st.number_input(
-        "Years In Current Role", min_value=0, max_value=30, value=2
+        "Years In Current Role", min_value=0, max_value=30, value=0
     )
     YearsSinceLastPromotion = st.number_input(
-        "Years Since Last Promotion", min_value=0, max_value=30, value=1
+        "Years Since Last Promotion", min_value=0, max_value=30, value=0
     )
     DistanceFromHome = st.number_input(
-        "Distance From Home", min_value=0, max_value=100, value=5
+        "Distance From Home", min_value=0, max_value=100, value=0
     )
 
 with col3:
@@ -73,13 +73,13 @@ with col3:
         "OverTime", ["No", "Yes"], index=0
     )
     JobSatisfaction = st.selectbox(
-        "Job Satisfaction", [1, 2, 3, 4], index=2
+        "Job Satisfaction", [1, 2, 3, 4], index=0
     )
     RelationshipSatisfaction = st.selectbox(
-        "Relationship Satisfaction", [1, 2, 3, 4], index=2
+        "Relationship Satisfaction", [1, 2, 3, 4], index=0
     )
     WorkLifeBalance = st.selectbox(
-        "Work Life Balance", [1, 2, 3, 4], index=2
+        "Work Life Balance", [1, 2, 3, 4], index=0
     )
 
 st.markdown("---")
